@@ -699,3 +699,5 @@ W5: 20个CSV测试 → 修bug → 内测
 | Function Calling 选错函数 | 中 | 函数名写够清晰，description 写够详细 |
 | 大 CSV (100MB+) pandas 内存炸 | 低（MVP 限 10MB） | 限制文件大小 + 只读前 10000 行 |
 | DeepSeek API 服务中断 | 低 | 错误提示友好 + 备选模型切换方案 |
+# DeepChart
+## Updated via Graphite
